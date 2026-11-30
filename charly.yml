@@ -61,7 +61,7 @@ pod-cdi:
         # the upstream image directly removes the dependency entirely: nothing imports this
         # repo back, and this repo imports nothing that imports it.
         #
-        # Same coordinate as distro-cachyos's box/cachyos, which pins it for the same
+        # Same pin style as distro-cachyos's box/cachyos, which pins it for the same
         # reason: Docker Hub publishes only a rolling tag for cachyos-v3, so a digest is the
         # most precise coordinate available. Refreshed 2026-11-30 to the digest Docker Hub
         # published for `latest` on 2026-11-29T21:28Z:
