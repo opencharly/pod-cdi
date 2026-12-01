@@ -22,8 +22,9 @@
 #    /usr/bin/nvidia-ctk, /etc/cdi/nvidia.yaml (27076 bytes).
 #
 #  Consumers (all pods): box/ai-toolkit-cdi, box/comfyui-cdi, box/cuda-check-cdi,
-#  box/immich-cdi, box/jupyter-ml-cdi, box/ollama-cdi, box/python-ml-cdi,
-#  box/unsloth-studio-cdi in opencharly/distro-cachyos.
+#  box/immich-cdi, box/ollama-cdi, box/python-ml-cdi in opencharly/distro-cachyos.
+#  (box/jupyter-ml-cdi and box/unsloth-studio-cdi were retired in distro-cachyos
+#  v2026.332.1008 and are not consumers.)
 
 import:
     # A builder map does NOT cross a namespace boundary (distro-cachyos's own box/cachyos
