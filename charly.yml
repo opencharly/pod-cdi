@@ -33,7 +33,7 @@ import:
     # (distro-arch#76, sdk#607, plugin-box#92, charly#1230), without which an image built
     # through this base emits the retired `COPY --from=<carrier> .agents/skills` step and
     # fails on a cold build (opencharly/sdk#598).
-    - arch: '@github.com/opencharly/distro-arch:v2026.339.2351'
+    - arch: '@github.com/opencharly/distro-arch:v2026.343.0141'
 
 pod-cdi:
     candy:
